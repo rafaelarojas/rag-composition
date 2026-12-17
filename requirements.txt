@@ -1,0 +1,2 @@
+# The runner uses the OpenAI-compatible SDK for OpenRouter chat and direct OpenAI embeddings.
+openai>=1.68.0,<3.0.0
